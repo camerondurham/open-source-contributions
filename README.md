@@ -7,6 +7,7 @@
 - [https://github.com/opensearch-project/OpenSearch/pull/11816]: Fix `painless` scripting language parsing of single-line comments
 - [https://github.com/opensearch-project/opensearch-js/pull/378]: Fix type definition of BulkOperation in OpenSearch JS client
 - [https://github.com/opensearch-project/opensearch-migrations/pull/1335]: Describe how to use snapshot cli tooling for SigV4 protected OpenSearch Services
+- [<https://github.com/opensearch-project/opensearch-rs/pull/245>]: Add Rust client constructors for bulk create operations without an explicit `_id`
 
 #### Amazon
 
@@ -18,8 +19,15 @@
 - [https://github.com/oracle/helidon/pull/860]: fix error handling in project example error handling
 - [https://github.com/metalbear-co/mirrord/pull/182]: select container for mirrord to impersonate in k8s pod
 
+### Reports and reproductions
+
+- [<https://github.com/opensearch-project/OpenSearch/issues/18245#issuecomment-7853570301>]: Independently benchmark the [scroll header fix by `jwils`](https://github.com/opensearch-project/OpenSearch/pull/24005) on OpenSearch 2.19 and report search latency comparable to disabling task resource tracking
+- [<https://github.com/opensearch-project/OpenSearch/issues/23162>]: Show that `max_clause_count` affects keyword-sort latency even for a single-clause query starting in OpenSearch 2.12.0
+- [<https://github.com/opensearch-project/opensearch-java/issues/2145>]: Use a local HTTP fixture to reproduce a parsing failure in Java clients 3.9.0 and 3.10.0 when a successful `searchShards` response omits `attributes` and `transport_address`
+
 ### Documentation
 
+- [<https://github.com/opensearch-project/documentation-website/pull/9706>]: Document how deleting an in-progress OpenSearch snapshot stops the operation and removes the partial snapshot
 - [https://github.com/MicrosoftDocs/windows-uwp/pull/2998]: add context for `?` in Windows UMP Rust tutorial
 - [https://github.com/MicrosoftDocs/terminal/pull/193]: better details for Windows Terminal ssh profile creation
 - [https://github.com/aws-amplify/docs/pull/3128]: add notes on papercuts when using structured types with AWS Lambda Go Runtime
